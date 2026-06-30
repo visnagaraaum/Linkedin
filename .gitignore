@@ -1,0 +1,9 @@
+# Backend env
+linkedin-backend/config/config.env
+
+# Frontend env
+linkedin-frontend/.env
+
+# Node modules
+linkedin-backend/node_modules/
+linkedin-frontend/node_modules/
